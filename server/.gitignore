@@ -1,0 +1,7 @@
+# Node stuff
+node_modules/
+
+# Envs
+.env
+.env.*.local
+

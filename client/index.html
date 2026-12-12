@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>F2DB Experiment</title>
+</head>
+<body>
+
+  <h1>F2DB Client</h1>
+  <button id="test">Test Database</button>
+
+  <pre id="result"></pre>
+
+  <script>
+    document.querySelector("#test").onclick = async () => {
+      const response = await fetch("/db-test");
+      const data = await response.json();
+
+      document.querySelector("#result").textContent =
+        JSON.stringify(data, null, 2);
+    };
+  </script>
+
+</body>
+</html>
